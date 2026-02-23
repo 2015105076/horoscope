@@ -1,0 +1,184 @@
+﻿{
+  "disclaimer_level": "entertainment",
+  "topics": {
+    "general": {
+      "rules": [
+        {
+          "dominant_element": "木",
+          "weak_element": "金",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "稳中求进", "detail": "优先选择可持续推进的目标"},
+            {"point": "补短板", "detail": "刻意训练薄弱环节以平衡节奏"}
+          ]
+        },
+        {
+          "dominant_element": "火",
+          "weak_element": "水",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "节奏管理", "detail": "把重要事项拆解到周计划"},
+            {"point": "留出恢复", "detail": "保持休息与复盘的窗口"}
+          ]
+        },
+        {
+          "dominant_element": "土",
+          "weak_element": "木",
+          "strength_hint": "中和",
+          "advice": [
+            {"point": "保持耐心", "detail": "用稳定积累提升确定性"}
+          ]
+        },
+        {
+          "dominant_element": "any",
+          "weak_element": "any",
+          "strength_hint": "偏弱",
+          "advice": [
+            {"point": "先稳后进", "detail": "先建立可坚持的基础节奏"},
+            {"point": "降低噪音", "detail": "减少同时推进的任务数量"}
+          ]
+        }
+      ],
+      "default": [
+        {"point": "记录与复盘", "detail": "每周记录关键事件并做简短复盘"},
+        {"point": "小步迭代", "detail": "保持可执行的小目标"}
+      ]
+    },
+    "career": {
+      "rules": [
+        {
+          "dominant_element": "金",
+          "weak_element": "木",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "聚焦专业", "detail": "选择可深耕的专业路径"},
+            {"point": "流程化", "detail": "建立标准流程提升产出稳定性"}
+          ]
+        },
+        {
+          "dominant_element": "木",
+          "weak_element": "金",
+          "strength_hint": "中和",
+          "advice": [
+            {"point": "结构化表达", "detail": "加强文档与结构化沟通"},
+            {"point": "协作推进", "detail": "用团队协作扩大影响力"}
+          ]
+        },
+        {
+          "dominant_element": "火",
+          "weak_element": "水",
+          "strength_hint": "偏弱",
+          "advice": [
+            {"point": "节奏管理", "detail": "避免过度承诺，留出缓冲"}
+          ]
+        }
+      ],
+      "default": [
+        {"point": "明确优先级", "detail": "用单一最重要目标聚焦资源"},
+        {"point": "可视化进度", "detail": "建立可跟踪的里程碑"}
+      ]
+    },
+    "wealth": {
+      "rules": [
+        {
+          "dominant_element": "土",
+          "weak_element": "水",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "重视现金流", "detail": "优先确保稳定的现金流与流动性"},
+            {"point": "分散风险", "detail": "避免过度集中在单一方向"}
+          ]
+        },
+        {
+          "dominant_element": "金",
+          "weak_element": "木",
+          "strength_hint": "中和",
+          "advice": [
+            {"point": "守正稳健", "detail": "以长期与低波动策略为主"},
+            {"point": "预算纪律", "detail": "建立可执行的收支记录"}
+          ]
+        },
+        {
+          "dominant_element": "火",
+          "weak_element": "水",
+          "strength_hint": "偏弱",
+          "advice": [
+            {"point": "控制冲动", "detail": "先验证再投入，避免情绪决策"}
+          ]
+        }
+      ],
+      "default": [
+        {"point": "设定目标", "detail": "明确阶段性财务目标与期限"},
+        {"point": "留出弹性", "detail": "保留应急储备以应对变化"}
+      ]
+    },
+    "relationship": {
+      "rules": [
+        {
+          "dominant_element": "木",
+          "weak_element": "金",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "耐心倾听", "detail": "给对方表达的完整空间"},
+            {"point": "放慢节奏", "detail": "避免过快推进造成压力"}
+          ]
+        },
+        {
+          "dominant_element": "水",
+          "weak_element": "土",
+          "strength_hint": "中和",
+          "advice": [
+            {"point": "边界清晰", "detail": "明确需求与底线，减少误解"},
+            {"point": "稳定回应", "detail": "用稳定的回应建立信任"}
+          ]
+        },
+        {
+          "dominant_element": "火",
+          "weak_element": "水",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "降温沟通", "detail": "先处理情绪，再处理问题"}
+          ]
+        }
+      ],
+      "default": [
+        {"point": "真诚表达", "detail": "用清晰表达替代猜测"},
+        {"point": "共同节奏", "detail": "对齐节奏与预期，减少摩擦"}
+      ]
+    },
+    "health": {
+      "rules": [
+        {
+          "dominant_element": "火",
+          "weak_element": "水",
+          "strength_hint": "偏强",
+          "advice": [
+            {"point": "降温养护", "detail": "注意作息与情绪平衡"},
+            {"point": "补充水分", "detail": "保持规律补水与休息"}
+          ]
+        },
+        {
+          "dominant_element": "水",
+          "weak_element": "火",
+          "strength_hint": "偏弱",
+          "advice": [
+            {"point": "循序运动", "detail": "以低强度、持续性为主"},
+            {"point": "规律饮食", "detail": "保持稳定作息与饮食节律"}
+          ]
+        },
+        {
+          "dominant_element": "土",
+          "weak_element": "木",
+          "strength_hint": "中和",
+          "advice": [
+            {"point": "温和调理", "detail": "保持温和稳定的生活节奏"}
+          ]
+        }
+      ],
+      "default": [
+        {"point": "规律作息", "detail": "尽量保持固定睡眠时间"},
+        {"point": "适度活动", "detail": "保持轻量、有氧的日常活动"}
+      ]
+    }
+  }
+}
